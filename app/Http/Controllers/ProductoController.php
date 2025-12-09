@@ -17,7 +17,7 @@ class ProductoController extends Controller
     }
 
     /**
-     * Formulario para crear producto.
+     * Formulario para crear producto. jaja
      */
     public function create()
     {
